@@ -48,11 +48,11 @@
 #define ID8MAX 1720
 #define ID8MIN 610
 #define ID9MAX 1760
-#define ID9MIN 610
+#define ID9MIN 660
 #define ID10MAX 1887
 #define ID10MIN 950
 
-#define Servo1Start 94
+#define Servo1Start 120
 #define Servo2Start 87
 #define Servo3Start 70
 #define Servo4Start 64

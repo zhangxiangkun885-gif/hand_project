@@ -1,0 +1,13 @@
+# 忽略编译生成的目录和文件
+build/
+build-*/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+
+# 忽略 Qt Creator 的用户特定配置
+*.user
+*.user.*
